@@ -1,0 +1,2 @@
+# 忽略 api 目录下的 node_modules
+api/node_modules/
